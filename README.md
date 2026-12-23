@@ -15,3 +15,9 @@ Search on GitHub using keywords like `html-table-rowspan-colspan` or visit direc
 1. **Clone the repository** (or click the green **Code** button > **Download ZIP** and extract it):
    ```bash
    git clone https://github.com
+
+# Git link code
+    https://github.com/Surendra-Kumar-SK/Table-Colspan-Rowspan.git
+
+# Git cmd code
+   
