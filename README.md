@@ -1,15 +1,17 @@
-# HTML Table Layout Practice
+# HTML Table Layout Practice (`rowspan` & `colspan`)
 
-A basic Web Technology assignment demonstrating how to structure complex, multi-cell layouts using standard HTML `<table>` elements with `rowspan` and `colspan`.
+A Web Technology assignment demonstrating how to build a complex, irregular grid layout using standard HTML `<table>` elements with `rowspan` and `colspan` attributes.
 
-## Preview
-The layout divides a single grid into 11 merged cells (`1` through `10`, plus `Web Tech`) spanning multiple rows and columns.
+## 🔍 How to Find This Repository
+Search on GitHub using keywords like `html-table-rowspan-colspan` or visit directly:
+`https://github.com`
 
-## Technologies Used
-- **HTML5** (`<table>`, `<tr>`, `<td>`, `rowspan`, `colspan`)
-- **CSS3** (border collapse, cell sizing, and text alignment)
+## 🚀 How to Run
 
-## How to Run
-1. Clone the repository:
+### Option 1: View Online (No Download Needed)
+* Open the live demo here: **[Live Preview](https://github.io)** *(Enable GitHub Pages in repo settings for this link to work)*
+
+### Option 2: Run Locally on Your Computer
+1. **Clone the repository** (or click the green **Code** button > **Download ZIP** and extract it):
    ```bash
    git clone https://github.com
